@@ -13,6 +13,7 @@ A commitment towords the dreams..
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -30,6 +31,7 @@ A commitment towords the dreams..
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
 |  |
@@ -51,4 +53,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
