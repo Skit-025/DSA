@@ -7,6 +7,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Skit-025/DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
@@ -27,6 +28,7 @@ A commitment towords the dreams..
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -57,4 +59,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
