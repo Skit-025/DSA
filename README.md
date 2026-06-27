@@ -10,6 +10,7 @@ A commitment towords the dreams..
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -25,6 +26,7 @@ A commitment towords the dreams..
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/Skit-025/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
@@ -33,6 +35,7 @@ A commitment towords the dreams..
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -65,4 +68,12 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
