@@ -9,6 +9,7 @@ A commitment towords the dreams..
 | [0001-two-sum](https://github.com/Skit-025/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Skit-025/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
@@ -35,6 +36,7 @@ A commitment towords the dreams..
 | ------- |
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Skit-025/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
@@ -66,6 +68,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Skit-025/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
