@@ -5,7 +5,13 @@ public:
         sort(nums.begin(),nums.end());
         vector<vector<int>>sol;
         for(int i=0;i<n-3;i++){
-                if(i>0 && nums[i-1]==nums[i])continue;
+                if(i>0 && nums[i]==nums[i-1])continue;
+
+            long long minSum = (long long)nums[i] + nums[i+1] + nums[i+2] + nums[i+3];
+            if(minSum > target) break;
+            long long maxSum = (long long)nums[i] + nums[n-1] + nums[n-2] + nums[n-3];
+            if(maxSum < target) continue;
+
             for(int j=i+1;j<n-2;j++){
                 if(j>i+1 && nums[j-1]==nums[j])continue;
                 int k=j+1;
