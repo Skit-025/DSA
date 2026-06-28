@@ -15,6 +15,7 @@ A commitment towords the dreams..
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/Skit-025/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -71,6 +72,7 @@ A commitment towords the dreams..
 | ------- |
 | [0015-3sum](https://github.com/Skit-025/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
