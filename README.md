@@ -21,6 +21,7 @@ A commitment towords the dreams..
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Skit-025/DSA/tree/master/0152-maximum-product-subarray) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -88,4 +89,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
