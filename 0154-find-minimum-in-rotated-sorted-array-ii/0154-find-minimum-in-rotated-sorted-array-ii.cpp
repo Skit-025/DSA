@@ -13,7 +13,7 @@ public:
                 right=mid;
             }
             else{
-                right--;
+                left++;
             }
         }
         return nums[left]; //left==right
