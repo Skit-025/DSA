@@ -12,6 +12,7 @@ A commitment towords the dreams..
 | [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/Skit-025/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
@@ -115,6 +116,7 @@ A commitment towords the dreams..
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Skit-025/DSA/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Skit-025/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
