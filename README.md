@@ -32,6 +32,7 @@ A commitment towords the dreams..
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Skit-025/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Skit-025/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Skit-025/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -128,6 +129,7 @@ A commitment towords the dreams..
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Skit-025/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Skit-025/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Skit-025/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
