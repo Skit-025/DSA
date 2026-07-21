@@ -27,6 +27,7 @@ A commitment towords the dreams..
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Skit-025/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0238-product-of-array-except-self](https://github.com/Skit-025/DSA/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
@@ -52,6 +53,7 @@ A commitment towords the dreams..
 | [0118-pascals-triangle](https://github.com/Skit-025/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Skit-025/DSA/tree/master/0152-maximum-product-subarray) |
+| [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Two Pointers
 |  |
@@ -101,6 +103,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Stack
 |  |
@@ -114,6 +117,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Skit-025/DSA/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Union-Find
@@ -128,6 +132,7 @@ A commitment towords the dreams..
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Skit-025/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Skit-025/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
