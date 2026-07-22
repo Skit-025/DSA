@@ -18,7 +18,6 @@ public:
     }
 
     int maxDistance(vector<int>& position, int m) {
-        int answer = 0;
         int n = position.size();
         sort(position.begin(), position.end());
 
@@ -28,12 +27,11 @@ public:
         while (low <= high) {
             int mid = low + (high - low) / 2;
             if (canPlaceBalls(mid, position, m)) {
-                answer = mid;
                 low = mid + 1;
             } else {
                 high = mid - 1;
             }
         }
-        return answer;
+        return high;
     }
 };
