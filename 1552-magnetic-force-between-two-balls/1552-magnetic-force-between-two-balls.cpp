@@ -5,8 +5,10 @@ public:
         int prevBallPos = position[0];
         int ballsPlaced = 1;
 
-        // Iterate on each 'position' and place a ball there if we can place it.
-        for (int i = 1; i < position.size() && ballsPlaced < m; ++i) {
+        //Ye chepa hua code h knu ki ye 10 ms jaldi chal jata h and for now it's possible for me to write this level of code :< ;
+
+        // Iterate on each 'position' and place a ball there if we can place it.   
+        for (int i = 1; i < position.size() && ballsPlaced < m; i++) {
             int currPos = position[i];
             // Check if we can place the ball at the current position.
             if (currPos - prevBallPos >= x) {
