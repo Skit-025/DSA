@@ -1,16 +1,21 @@
 class Solution {
 public:
-    bool canPlace(vector<int>& position, int m,int force){
-        int balls=1;
-        int lastpos=position[0];
-        for(int x : position){
-            if(x-lastpos>=force){
-                balls++;
-                lastpos=x;
-            }
+bool canPlace(vector<int>& position, int m, int force) {
+    int balls = 1;
+    int lastpos = position[0];
+
+    for (int i = 1; i < position.size(); i++) {
+        if (position[i] - lastpos >= force) {
+            balls++;
+            lastpos = position[i];
+
+            if (balls == m)
+                return true;
         }
-        return balls>=m;
     }
+
+    return false;
+}
     int maxDistance(vector<int>& position, int m) {
         sort(position.begin(),position.end());
         int l=1;
