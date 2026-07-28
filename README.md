@@ -84,6 +84,7 @@ A commitment towords the dreams..
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Matrix
 |  |
@@ -107,6 +108,7 @@ A commitment towords the dreams..
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Greedy
 |  |
@@ -166,4 +168,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Skit-025/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+## Counting Sort
+|  |
+| ------- |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 <!---LeetCode Topics End-->
