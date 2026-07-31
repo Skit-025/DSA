@@ -3,36 +3,39 @@ public:
     string minWindow(string s, string t) {
         if (t.size() > s.size()) return "";
 
-        vector<int> need(256, 0), have(256, 0);
-        for (char c : t) need[c]++;
+        vector<int> freq(128, 0);
 
+        for (char c : t)
+            freq[c]++;
+
+        int left = 0;
+        int start = 0;
+        int minLen = INT_MAX;
         int required = t.size();
-        int left = 0, minLen = INT_MAX, start = -1;
 
         for (int right = 0; right < s.size(); right++) {
-            if (need[s[right]] > 0) {
-                have[s[right]]++;
-                if (have[s[right]] <= need[s[right]]) {
-                    required--;
-                }
-            }
+
+            if (freq[s[right]] > 0)
+                required--;
+
+            freq[s[right]]--;
 
             while (required == 0) {
+
                 if (right - left + 1 < minLen) {
                     minLen = right - left + 1;
                     start = left;
                 }
 
-                if (need[s[left]] > 0) {
-                    have[s[left]]--;
-                    if (have[s[left]] < need[s[left]]) {
-                        required++;
-                    }
-                }
+                freq[s[left]]++;
+
+                if (freq[s[left]] > 0)
+                    required++;
+
                 left++;
             }
         }
 
-        return (start == -1) ? "" : s.substr(start, minLen);
+        return minLen == INT_MAX ? "" : s.substr(start, minLen);
     }
 };
