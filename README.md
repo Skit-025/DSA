@@ -72,6 +72,7 @@ A commitment towords the dreams..
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
@@ -88,6 +89,7 @@ A commitment towords the dreams..
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Skit-025/DSA/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
