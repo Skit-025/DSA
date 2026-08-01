@@ -61,6 +61,7 @@ A commitment towords the dreams..
 | [0118-pascals-triangle](https://github.com/Skit-025/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Skit-025/DSA/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Two Pointers
@@ -75,6 +76,7 @@ A commitment towords the dreams..
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -93,6 +95,7 @@ A commitment towords the dreams..
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Skit-025/DSA/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
