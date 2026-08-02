@@ -55,6 +55,7 @@ A commitment towords the dreams..
 | [0128-longest-consecutive-sequence](https://github.com/Skit-025/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/Skit-025/DSA/tree/master/0205-isomorphic-strings) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 ## Dynamic Programming
 |  |
@@ -99,6 +100,7 @@ A commitment towords the dreams..
 | [0205-isomorphic-strings](https://github.com/Skit-025/DSA/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -125,6 +127,7 @@ A commitment towords the dreams..
 | [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -190,6 +193,7 @@ A commitment towords the dreams..
 ## Counting Sort
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## String Matching
 |  |
@@ -201,4 +205,12 @@ A commitment towords the dreams..
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
