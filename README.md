@@ -16,6 +16,7 @@ A commitment towords the dreams..
 | [0035-search-insert-position](https://github.com/Skit-025/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -48,6 +49,7 @@ A commitment towords the dreams..
 | ------- |
 | [0001-two-sum](https://github.com/Skit-025/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Skit-025/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -90,6 +92,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -120,6 +123,7 @@ A commitment towords the dreams..
 | ------- |
 | [0015-3sum](https://github.com/Skit-025/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
