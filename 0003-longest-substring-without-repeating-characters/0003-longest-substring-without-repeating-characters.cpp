@@ -3,7 +3,7 @@ public:
     int lengthOfLongestSubstring(string s) {
         int n=s.size();
         int HashLen =128;
-        vector hash(HashLen,-1);
+        vector<int> hash(HashLen,-1);
          int l=0 , r=0, maxLen =0;
          while(r<n){
             if(hash[s[r]]!=-1){
