@@ -50,6 +50,7 @@ A commitment towords the dreams..
 | ------- |
 | [0001-two-sum](https://github.com/Skit-025/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
@@ -96,6 +97,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Skit-025/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
@@ -123,6 +125,7 @@ A commitment towords the dreams..
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
