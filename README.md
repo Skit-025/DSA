@@ -45,6 +45,7 @@ A commitment towords the dreams..
 | [1901-find-a-peak-element-ii](https://github.com/Skit-025/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A commitment towords the dreams..
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
+| [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A commitment towords the dreams..
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 ## Greedy
 |  |
 | ------- |
