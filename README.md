@@ -63,6 +63,7 @@ A commitment towords the dreams..
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
@@ -94,6 +95,7 @@ A commitment towords the dreams..
 | [0443-string-compression](https://github.com/Skit-025/DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Skit-025/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Skit-025/DSA/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -124,6 +126,7 @@ A commitment towords the dreams..
 | [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Skit-025/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Skit-025/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -167,6 +170,7 @@ A commitment towords the dreams..
 | [0011-container-with-most-water](https://github.com/Skit-025/DSA/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/Skit-025/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Stack
 |  |
