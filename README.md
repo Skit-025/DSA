@@ -44,6 +44,7 @@ A commitment towords the dreams..
 | [1539-kth-missing-positive-number](https://github.com/Skit-025/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1901-find-a-peak-element-ii](https://github.com/Skit-025/DSA/tree/master/1901-find-a-peak-element-ii) |
+| [1929-concatenation-of-array](https://github.com/Skit-025/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
@@ -105,6 +106,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/Skit-025/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
