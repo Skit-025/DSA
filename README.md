@@ -117,6 +117,7 @@ A commitment towords the dreams..
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0038-count-and-say](https://github.com/Skit-025/DSA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -181,6 +182,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Skit-025/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
