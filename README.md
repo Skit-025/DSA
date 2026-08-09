@@ -115,6 +115,7 @@ A commitment towords the dreams..
 | [0005-longest-palindromic-substring](https://github.com/Skit-025/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Skit-025/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
+| [0038-count-and-say](https://github.com/Skit-025/DSA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
