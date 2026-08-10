@@ -36,6 +36,7 @@ A commitment towords the dreams..
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
+| [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Skit-025/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Skit-025/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -67,6 +68,7 @@ A commitment towords the dreams..
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
+| [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Skit-025/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
@@ -136,6 +138,7 @@ A commitment towords the dreams..
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
+| [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Skit-025/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Skit-025/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
