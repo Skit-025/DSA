@@ -1,25 +1,26 @@
 class Solution {
 public:
     bool closeStrings(string word1, string word2) {
-        int w1=word1.size();
-        int w2=word2.size();
-        if(w1>w2 || w2>w1)return false;
-        vector<int>freq1(26,0);
-        vector<int>freq2(26,0);
-        vector<bool> present1(26, false), present2(26, false);
-        for(char c:word1){
-            freq1[c-'a']++;
-            present1[c-'a']=true;
+        if (word1.size() != word2.size()) return false;
+
+        int f1[26] = {}, f2[26] = {};
+
+        for (char c : word1) ++f1[c - 'a'];
+        for (char c : word2) ++f2[c - 'a'];
+
+        for (int i = 0; i < 26; ++i) {
+            if ((f1[i] == 0) != (f2[i] == 0))
+                return false;
         }
-        for(char c:word2){
-            freq2[c-'a']++;
-            present2[c-'a']=true;
+
+        sort(f1, f1 + 26);
+        sort(f2, f2 + 26);
+
+        for (int i = 0; i < 26; ++i) {
+            if (f1[i] != f2[i])
+                return false;
         }
-        for(int i =0;i<26;i++){
-            if(present1[i]!=present2[i])return false;
-        }
-        sort(freq1.begin(),freq1.end());
-        sort(freq2.begin(),freq2.end());
-        return freq1==freq2;
+
+        return true;
     }
 };
