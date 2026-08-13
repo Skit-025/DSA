@@ -34,6 +34,7 @@ A commitment towords the dreams..
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
+| [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
 | [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
@@ -69,6 +70,7 @@ A commitment towords the dreams..
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
+| [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Skit-025/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -141,6 +143,7 @@ A commitment towords the dreams..
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
+| [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Skit-025/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -175,6 +178,7 @@ A commitment towords the dreams..
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
+| [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Skit-025/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
