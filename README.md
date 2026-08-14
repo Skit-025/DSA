@@ -77,6 +77,7 @@ A commitment towords the dreams..
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Skit-025/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Skit-025/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Skit-025/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
@@ -154,6 +155,7 @@ A commitment towords the dreams..
 | [1768-merge-strings-alternately](https://github.com/Skit-025/DSA/tree/master/1768-merge-strings-alternately) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Skit-025/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Skit-025/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Matrix
@@ -274,6 +276,7 @@ A commitment towords the dreams..
 | [0438-find-all-anagrams-in-a-string](https://github.com/Skit-025/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Skit-025/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Skit-025/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
