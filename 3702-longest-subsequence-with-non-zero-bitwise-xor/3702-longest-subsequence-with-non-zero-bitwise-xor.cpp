@@ -13,5 +13,5 @@ public:
 
         if(isnonzero)return nums.size()-1;
         return 0;
-    }
+}
 };
