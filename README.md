@@ -118,6 +118,7 @@ A commitment towords the dreams..
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/Skit-025/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -131,6 +132,7 @@ A commitment towords the dreams..
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Skit-025/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Skit-025/DSA/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/Skit-025/DSA/tree/master/0076-minimum-window-substring) |
@@ -174,6 +176,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
