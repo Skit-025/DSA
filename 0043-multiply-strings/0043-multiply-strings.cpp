@@ -4,75 +4,31 @@ public:
         if (num1 == "0" || num2 == "0")
             return "0";
 
-        int m = num1.size();
-        int n = num2.size();
+        int n = num1.size();
+        int m = num2.size();
 
-        vector<string> arr(n);
+        vector<int> res(n + m);
 
-        int idx = 0;
+        for (int i = n - 1; i >= 0; --i) {
+            for (int j = m - 1; j >= 0; --j) {
+                int x = (num1[i] - '0') * (num2[j] - '0');
+                int p = i + j + 1;
 
-        for (int i = 1; i <= n; i++) {
-
-            string ans = "";
-
-            int curr = num2[n - i] - '0';
-
-            // multiply num1 by current digit
-            int carry = 0;
-
-            for (int j = m - 1; j >= 0; j--) {
-
-                int tmp = num1[j] - '0';
-
-                int product = curr * tmp + carry;
-
-                ans += char((product % 10) + '0');
-
-                carry = product / 10;
+                res[p] += x;
+                res[p - 1] += res[p] / 10;
+                res[p] %= 10;
             }
-
-            if (carry)
-                ans += to_string(carry);
-
-            reverse(ans.begin(), ans.end());
-
-            // shift according to position
-            ans += string(i - 1, '0');
-
-            arr[idx++] = ans;
         }
 
-        // Add all partial products
-        string result = "0";
+        string ans;
+        int i = 0;
 
-        for (string &s : arr) {
+        while (i < res.size() && res[i] == 0)
+            ++i;
 
-            int i = result.size() - 1;
-            int j = s.size() - 1;
+        while (i < res.size())
+            ans += char('0' + res[i++]);
 
-            string temp = "";
-            int carry = 0;
-
-            while (i >= 0 || j >= 0 || carry) {
-
-                int sum = carry;
-
-                if (i >= 0)
-                    sum += result[i--] - '0';
-
-                if (j >= 0)
-                    sum += s[j--] - '0';
-
-                temp += char((sum % 10) + '0');
-
-                carry = sum / 10;
-            }
-
-            reverse(temp.begin(), temp.end());
-
-            result = temp;
-        }
-
-        return result;
+        return ans;
     }
 };
