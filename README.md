@@ -141,6 +141,7 @@ A commitment towords the dreams..
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Skit-025/DSA/tree/master/0205-isomorphic-strings) |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Skit-025/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
@@ -276,6 +277,7 @@ A commitment towords the dreams..
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
 ## Sliding Window
 |  |
@@ -313,4 +315,21 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Skit-025/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Skit-025/DSA/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
