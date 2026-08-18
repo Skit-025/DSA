@@ -116,6 +116,7 @@ A commitment towords the dreams..
 | [0567-permutation-in-string](https://github.com/Skit-025/DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Skit-025/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
+| [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/Skit-025/DSA/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Skit-025/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Skit-025/DSA/tree/master/1768-merge-strings-alternately) |
@@ -126,6 +127,7 @@ A commitment towords the dreams..
 | ------- |
 | [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Skit-025/DSA/tree/master/0054-spiral-matrix) |
+| [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/Skit-025/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
@@ -159,6 +161,7 @@ A commitment towords the dreams..
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/Skit-025/DSA/tree/master/0796-rotate-string) |
 | [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
+| [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [0916-word-subsets](https://github.com/Skit-025/DSA/tree/master/0916-word-subsets) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Skit-025/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -222,6 +225,7 @@ A commitment towords the dreams..
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
+| [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Skit-025/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
