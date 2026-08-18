@@ -2,12 +2,12 @@ class Solution {
 public:
     int largestInteger(vector<int>& nums, int k) {
         int n=nums.size();
-        unordered_map<int,int>freq;
+        vector<int>freq(51,0);
         for(int i:nums)freq[i]++;
         if(k==1){
             int ans=-1;
-            for(auto &p:freq){
-                if(p.second==1)ans=max(ans,p.first);
+            for(int x:nums){
+                if(freq[x]==1)ans=max(ans,x);
             }
             return ans;
         }
