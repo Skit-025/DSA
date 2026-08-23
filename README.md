@@ -170,6 +170,7 @@ A commitment towords the dreams..
 | [1657-determine-if-two-strings-are-close](https://github.com/Skit-025/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/Skit-025/DSA/tree/master/1768-merge-strings-alternately) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Skit-025/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1927-sum-game](https://github.com/Skit-025/DSA/tree/master/1927-sum-game) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Skit-025/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Skit-025/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Skit-025/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -190,6 +191,7 @@ A commitment towords the dreams..
 | [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/Skit-025/DSA/tree/master/1927-sum-game) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Sorting
 |  |
@@ -220,6 +222,7 @@ A commitment towords the dreams..
 | [0680-valid-palindrome-ii](https://github.com/Skit-025/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/Skit-025/DSA/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/Skit-025/DSA/tree/master/0881-boats-to-save-people) |
+| [1927-sum-game](https://github.com/Skit-025/DSA/tree/master/1927-sum-game) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Stack
 |  |
@@ -321,6 +324,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/Skit-025/DSA/tree/master/1927-sum-game) |
 ## Bracket Sequences
 |  |
 | ------- |
