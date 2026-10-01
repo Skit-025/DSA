@@ -141,6 +141,7 @@ A commitment towords the dreams..
 | [0006-zigzag-conversion](https://github.com/Skit-025/DSA/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Skit-025/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/Skit-025/DSA/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Skit-025/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Skit-025/DSA/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
@@ -231,6 +232,7 @@ A commitment towords the dreams..
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Skit-025/DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
 | [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
@@ -333,6 +335,7 @@ A commitment towords the dreams..
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Skit-025/DSA/tree/master/0020-valid-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Skit-025/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Skit-025/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
