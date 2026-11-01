@@ -23,6 +23,7 @@ A commitment towords the dreams..
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Skit-025/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Skit-025/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Skit-025/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Skit-025/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Skit-025/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -113,6 +114,7 @@ A commitment towords the dreams..
 | [0027-remove-element](https://github.com/Skit-025/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Skit-025/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Skit-025/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -209,6 +211,7 @@ A commitment towords the dreams..
 | [0018-4sum](https://github.com/Skit-025/DSA/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Skit-025/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Skit-025/DSA/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
 | [0451-sort-characters-by-frequency](https://github.com/Skit-025/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0791-custom-sort-string](https://github.com/Skit-025/DSA/tree/master/0791-custom-sort-string) |
 | [0833-find-and-replace-in-string](https://github.com/Skit-025/DSA/tree/master/0833-find-and-replace-in-string) |
@@ -373,4 +376,12 @@ A commitment towords the dreams..
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skit-025/DSA/tree/master/0876-middle-of-the-linked-list) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
