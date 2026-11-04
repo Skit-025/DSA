@@ -1,131 +1,126 @@
-
 class Solution {
 public:
     using ll = long long;
 
-    multiset<int> low, high;
-    ll sumLow = 0, sumHigh = 0;
+    struct BIT {
+        int n;
+        vector<ll> bit;
 
-    // Maintain median partition
-    void rebalance() {
-        int target = (low.size() + high.size() + 1) / 2;
+        BIT(int n) : n(n), bit(n + 1, 0) {}
 
-        while (low.size() > target) {
-            int val = *low.rbegin();
-
-            low.erase(prev(low.end()));
-            sumLow -= val;
-
-            high.insert(val);
-            sumHigh += val;
+        void add(int idx, ll val) {
+            for (; idx <= n; idx += idx & -idx)
+                bit[idx] += val;
         }
 
-        while (low.size() < target) {
-            int val = *high.begin();
-
-            high.erase(high.begin());
-            sumHigh -= val;
-
-            low.insert(val);
-            sumLow += val;
-        }
-    }
-
-    // Insert element into window
-    void add(int val) {
-        if (low.empty() || val <= *low.rbegin()) {
-            low.insert(val);
-            sumLow += val;
-        } else {
-            high.insert(val);
-            sumHigh += val;
+        ll sum(int idx) {
+            ll res = 0;
+            for (; idx > 0; idx -= idx & -idx)
+                res += bit[idx];
+            return res;
         }
 
-        rebalance();
-    }
+        // Smallest index whose prefix sum >= k
+        int kth(ll k) {
+            int idx = 0;
+            ll cur = 0;
 
-    // Remove element from window
-    void remove(int val) {
-        auto it = low.find(val);
+            for (int step = 1 << (31 - __builtin_clz(n)); step; step >>= 1) {
+                int nxt = idx + step;
 
-        if (it != low.end()) {
-            low.erase(it);
-            sumLow -= val;
-        } else {
-            auto it2 = high.find(val);
+                if (nxt <= n && cur + bit[nxt] < k) {
+                    idx = nxt;
+                    cur += bit[nxt];
+                }
+            }
 
-            high.erase(it2);
-            sumHigh -= val;
+            return idx + 1;
         }
-
-        rebalance();
-    }
-
-    // Calculate minimum cost to equalize window
-    ll getCost() {
-        ll median = *low.rbegin();
-
-        ll leftCost = median * low.size() - sumLow;
-        ll rightCost = sumHigh - median * high.size();
-
-        return leftCost + rightCost;
-    }
+    };
 
     long long minOperations(vector<int>& nums, int x, int k) {
         int n = nums.size();
 
-        // Reset state
-        low.clear();
-        high.clear();
-        sumLow = 0;
-        sumHigh = 0;
+        // Coordinate compression
+        vector<int> vals = nums;
+        sort(vals.begin(), vals.end());
+        vals.erase(unique(vals.begin(), vals.end()), vals.end());
 
-        // Step 1: Sliding window cost calculation
+        int m = vals.size();
+
+        BIT cnt(m), sum(m);
+
+        auto getId = [&](int v) {
+            return lower_bound(vals.begin(), vals.end(), v) - vals.begin() + 1;
+        };
+
+        auto add = [&](int v, int delta) {
+            int id = getId(v);
+            cnt.add(id, delta);
+            sum.add(id, 1LL * v * delta);
+        };
+
+        // Cost of current window
+        auto getCost = [&]() -> ll {
+            int sz = x;
+
+            // lower median
+            int medianId = cnt.kth((sz + 1) / 2);
+            ll median = vals[medianId - 1];
+
+            ll leftCnt = cnt.sum(medianId);
+            ll leftSum = sum.sum(medianId);
+
+            ll totalSum = sum.sum(m);
+            ll rightCnt = sz - leftCnt;
+            ll rightSum = totalSum - leftSum;
+
+            return median * leftCnt - leftSum
+                 + rightSum - median * rightCnt;
+        };
+
+        // Cost for every length-x window
         vector<ll> cost(n - x + 1);
 
-        for (int i = 0; i < x; i++) {
-            add(nums[i]);
-        }
+        for (int i = 0; i < x; i++)
+            add(nums[i], 1);
 
         cost[0] = getCost();
 
-        for (int i = x; i < n; i++) {
-            remove(nums[i - x]);
-            add(nums[i]);
+        for (int r = x; r < n; r++) {
+            add(nums[r - x], -1);
+            add(nums[r], 1);
 
-            cost[i - x + 1] = getCost();
+            cost[r - x + 1] = getCost();
         }
 
-        // Step 2: Dynamic Programming
-        const ll INF = 1e18;
+        // DP
+        const ll INF = (1LL << 62);
 
-        vector<vector<ll>> dp(
-            n + 1,
-            vector<ll>(k + 1, INF)
-        );
+        // prev[i] = minimum cost to select 'used' windows
+        // from first i elements
+        vector<ll> prev(n + 1, 0), cur(n + 1, INF);
 
-        dp[0][0] = 0;
+        for (int used = 1; used <= k; used++) {
+            fill(cur.begin(), cur.end(), INF);
 
-        for (int i = 1; i <= n; i++) {
-            for (int j = 0; j <= k; j++) {
+            for (int i = 1; i <= n; i++) {
 
-                // Option 1: Skip current element
-                dp[i][j] = dp[i - 1][j];
+                // Don't start a window at i-1
+                cur[i] = cur[i - 1];
 
-                // Option 2: Select a window of size x
-                if (j > 0 && i >= x) {
-                    int start = i - x;
-
-                    if (dp[i - x][j - 1] != INF) {
-                        dp[i][j] = min(
-                            dp[i][j],
-                            dp[i - x][j - 1] + cost[start]
-                        );
-                    }
+                // Take window [i-x, i-1]
+                if (i >= x && prev[i - x] != INF) {
+                    cur[i] = min(
+                        cur[i],
+                        prev[i - x] + cost[i - x]
+                    );
                 }
             }
+
+            prev.swap(cur);
         }
 
-        return dp[n][k];
+        return prev[n];
     }
 };
