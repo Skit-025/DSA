@@ -1,17 +1,39 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-       unordered_map<string,vector<string>> mp;
-       for(auto &it :strs){
-        string key=it;
-        sort(key.begin(),key.end());
-        mp[key].push_back(it);
-       }
+        // unordered_map<string,vector<string>>mp;
+        // for(string s : strs){
+        //     string key =s;
+        //     sort(key.begin(),key.end());
+        //     mp[key].push_back(s);
+        // }
+        // vector<vector<string>>ans;
+        // for(auto it:mp){
+        //     ans.push_back(it.second);
+        // }
+        // return ans;
 
-       vector<vector<string>>ans;
-       for(auto &itt :mp){
-        ans.push_back(move(itt.second));
-       }
-       return ans;
+        unordered_map<string,vector<string>>mp;
+
+        for(string s:strs){
+            int freq[26]={0};
+            for(char c:s){
+                freq[c -'a']++;
+            }
+
+            //generate unique key
+            string key="";
+
+            for(int i=0;i<26;i++){
+                key+=to_string(freq[i])+"#";
+            }
+            mp[key].push_back(s);
+        }
+
+        vector<vector<string>>ans;
+        for(auto it:mp){
+            ans.push_back(it.second);
+        }
+        return ans;
     }
 };
