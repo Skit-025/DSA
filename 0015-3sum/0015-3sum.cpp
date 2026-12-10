@@ -1,34 +1,35 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        int n=nums.size();
-        vector<vector<int>>sol;
+        vector<vector<int>>ans;
         sort(nums.begin(),nums.end());
-        for(int i=0;i<n-2;i++){
+        for(int i=0;i<nums.size()-2;i++){
+            //skip duplicates
             if(i>0 && nums[i]==nums[i-1])continue;
-            if(nums[i] > 0) break;
-            int j=i+1;
-            int k=n-1;
-            while(j<k){
-            int sum=nums[i]+nums[j]+nums[k];
-            if(sum>0){
-                k--;
+            int p1=i+1;
+            int p2=nums.size()-1;
+            while(p1<p2){
+                int sum=nums[i]+nums[p1]+nums[p2];
+                if(sum==0){
+                    ans.push_back({nums[i],nums[p1],nums[p2]});
+                    //skip the duplicate
+                    while(p1<p2 && nums[p1]==nums[p1+1]){
+                        p1++;
+                    }
+                    while(p1<p2 && nums[p2]==nums[p2-1]){
+                        p2--;
+                    }
+                    p1++;
+                    p2--;
+                }
+                else if(sum>0){
+                    p2--;
+                }
+                else{
+                    p1++;
+                }
             }
-            else if(sum<0){
-                j++;
-            }
-            else{
-                sol.push_back({nums[i],nums[j],nums[k]});
-                j++;
-                k--;
-            while(j < k && nums[j] == nums[j-1]) j++;
-            while(j < k && nums[k] == nums[k+1]) k--;
-
-            }
-
-            }
-            
-            }
-    return sol;
+        }
+        return ans;
     }
 };
