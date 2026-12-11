@@ -35,6 +35,7 @@ A commitment towords the dreams..
 | [0209-minimum-size-subarray-sum](https://github.com/Skit-025/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Skit-025/DSA/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Skit-025/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Skit-025/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Skit-025/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -127,6 +128,7 @@ A commitment towords the dreams..
 | [0125-valid-palindrome](https://github.com/Skit-025/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Skit-025/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Skit-025/DSA/tree/master/0443-string-compression) |
@@ -289,6 +291,7 @@ A commitment towords the dreams..
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Skit-025/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Skit-025/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Skit-025/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Skit-025/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Skit-025/DSA/tree/master/0875-koko-eating-bananas) |
@@ -303,6 +306,7 @@ A commitment towords the dreams..
 ## Bit Manipulation
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Skit-025/DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Graph Theory
@@ -403,4 +407,12 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Skit-025/DSA/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
