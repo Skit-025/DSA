@@ -58,6 +58,7 @@ A commitment towords the dreams..
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Skit-025/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/Skit-025/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/Skit-025/DSA/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Skit-025/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Skit-025/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Skit-025/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/Skit-025/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -208,6 +209,7 @@ A commitment towords the dreams..
 | [0074-search-a-2d-matrix](https://github.com/Skit-025/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Skit-025/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/Skit-025/DSA/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Skit-025/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Math
 |  |
 | ------- |
@@ -417,4 +419,12 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Skit-025/DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Skit-025/DSA/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
