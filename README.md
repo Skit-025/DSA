@@ -69,6 +69,7 @@ A commitment towords the dreams..
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Skit-025/DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3731-find-missing-elements](https://github.com/Skit-025/DSA/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Skit-025/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Skit-025/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -429,4 +430,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Skit-025/DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Skit-025/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
