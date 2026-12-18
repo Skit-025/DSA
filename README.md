@@ -64,6 +64,7 @@ A commitment towords the dreams..
 | [2295-replace-elements-in-an-array](https://github.com/Skit-025/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Skit-025/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Skit-025/DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Skit-025/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Skit-025/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Skit-025/DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -114,6 +115,7 @@ A commitment towords the dreams..
 | [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Skit-025/DSA/tree/master/0410-split-array-largest-sum) |
 | [0877-stone-game](https://github.com/Skit-025/DSA/tree/master/0877-stone-game) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Skit-025/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Skit-025/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Skit-025/DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Skit-025/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -280,6 +282,7 @@ A commitment towords the dreams..
 | [0560-subarray-sum-equals-k](https://github.com/Skit-025/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Skit-025/DSA/tree/master/0724-find-pivot-index) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Skit-025/DSA/tree/master/1208-get-equal-substrings-within-budget) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Skit-025/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Skit-025/DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Union-Find
 |  |
@@ -434,4 +437,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Skit-025/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Skit-025/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
