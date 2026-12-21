@@ -408,6 +408,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skit-025/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
@@ -441,4 +442,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Skit-025/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
