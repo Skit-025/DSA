@@ -8,7 +8,7 @@
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
- 
+
 //  My approach
 
 // class Solution {
@@ -42,13 +42,37 @@
 
 //dummy node approach
 
+// class Solution {
+// public:
+//     ListNode* removeElements(ListNode* head, int val) {
+
+//         if(head==nullptr)return head;
+//         ListNode dummy(0,head);
+//         ListNode* temp= &dummy;
+//         while(temp->next!=nullptr){
+//             if(temp->next->val==val){
+//                 ListNode* delnode= temp->next;
+//                 temp->next=temp->next->next;
+//                 delete delnode;
+//             }
+//             else{
+//                 temp=temp->next;
+//             }
+//         }
+//         return dummy.next;
+//     }
+// };
+
+//dummy node approach manually handling
+
 class Solution {
 public:
     ListNode* removeElements(ListNode* head, int val) {
 
         if(head==nullptr)return head;
-        ListNode dummy(0,head);
-        ListNode* temp= &dummy;
+        ListNode* dummy= new ListNode(0);
+        dummy->next=head;
+        ListNode* temp = dummy;
         while(temp->next!=nullptr){
             if(temp->next->val==val){
                 ListNode* delnode= temp->next;
@@ -59,6 +83,8 @@ public:
                 temp=temp->next;
             }
         }
-        return dummy.next;
+        head=dummy->next;
+        delete dummy;
+        return head;
     }
 };
