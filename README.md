@@ -223,6 +223,7 @@ A commitment towords the dreams..
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Skit-025/DSA/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Skit-025/DSA/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Skit-025/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Skit-025/DSA/tree/master/0048-rotate-image) |
@@ -416,6 +417,7 @@ A commitment towords the dreams..
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Skit-025/DSA/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Skit-025/DSA/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
@@ -462,6 +464,7 @@ A commitment towords the dreams..
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Skit-025/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
