@@ -138,6 +138,7 @@ A commitment towords the dreams..
 | [0141-linked-list-cycle](https://github.com/Skit-025/DSA/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/Skit-025/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Skit-025/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Skit-025/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Skit-025/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Skit-025/DSA/tree/master/0392-is-subsequence) |
@@ -271,6 +272,7 @@ A commitment towords the dreams..
 | [0020-valid-parentheses](https://github.com/Skit-025/DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Skit-025/DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Skit-025/DSA/tree/master/0071-simplify-path) |
+| [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Skit-025/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -417,6 +419,7 @@ A commitment towords the dreams..
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Skit-025/DSA/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skit-025/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
@@ -460,4 +463,5 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
