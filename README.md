@@ -416,6 +416,7 @@ A commitment towords the dreams..
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Skit-025/DSA/tree/master/0141-linked-list-cycle) |
+| [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skit-025/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
@@ -455,4 +456,8 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
