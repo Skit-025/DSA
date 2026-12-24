@@ -52,6 +52,7 @@ public:
             ListNode* newNode = new ListNode(carry);
             taill->next=newNode;
             taill=taill->next;
+            carry-=carry;
         }
         return headd;
     }
