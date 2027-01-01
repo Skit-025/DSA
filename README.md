@@ -437,6 +437,7 @@ A commitment towords the dreams..
 | ------- |
 | [0002-add-two-numbers](https://github.com/Skit-025/DSA/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skit-025/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0025-reverse-nodes-in-k-group](https://github.com/Skit-025/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0086-partition-list](https://github.com/Skit-025/DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/Skit-025/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Skit-025/DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -488,6 +489,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Skit-025/DSA/tree/master/0002-add-two-numbers) |
+| [0025-reverse-nodes-in-k-group](https://github.com/Skit-025/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/Skit-025/DSA/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
