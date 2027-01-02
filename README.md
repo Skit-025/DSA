@@ -52,6 +52,7 @@ A commitment towords the dreams..
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Skit-025/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Skit-025/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Skit-025/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Skit-025/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Skit-025/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Skit-025/DSA/tree/master/1552-magnetic-force-between-two-balls) |
@@ -294,6 +295,7 @@ A commitment towords the dreams..
 | [0844-backspace-string-compare](https://github.com/Skit-025/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Skit-025/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Skit-025/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Skit-025/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
 |  |
@@ -447,6 +449,7 @@ A commitment towords the dreams..
 | [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skit-025/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
 ## Quicksort
 |  |
 | ------- |
@@ -485,6 +488,7 @@ A commitment towords the dreams..
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/Skit-025/DSA/tree/master/0707-design-linked-list) |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
 ## Recursion
 |  |
 | ------- |
@@ -493,4 +497,12 @@ A commitment towords the dreams..
 | [0143-reorder-list](https://github.com/Skit-025/DSA/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Skit-025/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/Skit-025/DSA/tree/master/0234-palindrome-linked-list) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Skit-025/DSA/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
